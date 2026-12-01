@@ -1,3 +1,4 @@
 - [ ] Create live Cloud database for 18 tables, capacity rules, safe booking/cancellation actions, and realtime reads.
 - [ ] Build Thai responsive booking board with zones, availability counts, and reserve/return dialogs.
+- [ ] Add public CORS-enabled REST operations for available tables, bookings, and releases, including the requested query/body formats and HTTP 200 result envelopes.
 - [ ] Verify database actions, realtime setup, mobile layout, route metadata, and current build.

@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project architecture
+- Keep reservation changes behind the database's atomic booking and release functions, because public visitors must not bypass capacity, availability, or nickname checks.
+- Serve external booking operations through public TanStack Start server routes with explicit validation and CORS, because this project does not create Supabase Edge Functions.
+- Keep the public booking board on one shared query and realtime subscription, because all visitors must see the same 18-table state and availability counts.

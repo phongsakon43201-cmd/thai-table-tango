@@ -14,13 +14,87 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      restaurant_tables: {
+        Row: {
+          capacity: number
+          guest_count: number | null
+          id: string
+          reservation_name: string | null
+          status: string
+          table_number: number
+          updated_at: string
+          zone: string
+        }
+        Insert: {
+          capacity: number
+          guest_count?: number | null
+          id?: string
+          reservation_name?: string | null
+          status?: string
+          table_number: number
+          updated_at?: string
+          zone: string
+        }
+        Update: {
+          capacity?: number
+          guest_count?: number | null
+          id?: string
+          reservation_name?: string | null
+          status?: string
+          table_number?: number
+          updated_at?: string
+          zone?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
     }
     Functions: {
-      [_ in never]: never
+      cancel_restaurant_table: {
+        Args: { p_nickname: string; p_table_number: number; p_zone: string }
+        Returns: {
+          capacity: number
+          guest_count: number | null
+          id: string
+          reservation_name: string | null
+          status: string
+          table_number: number
+          updated_at: string
+          zone: string
+        }
+        SetofOptions: {
+          from: "*"
+          to: "restaurant_tables"
+          isOneToOne: true
+          isSetofReturn: false
+        }
+      }
+      reserve_restaurant_table: {
+        Args: {
+          p_guest_count: number
+          p_nickname: string
+          p_table_number: number
+          p_zone: string
+        }
+        Returns: {
+          capacity: number
+          guest_count: number | null
+          id: string
+          reservation_name: string | null
+          status: string
+          table_number: number
+          updated_at: string
+          zone: string
+        }
+        SetofOptions: {
+          from: "*"
+          to: "restaurant_tables"
+          isOneToOne: true
+          isSetofReturn: false
+        }
+      }
     }
     Enums: {
       [_ in never]: never
