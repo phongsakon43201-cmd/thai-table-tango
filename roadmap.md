@@ -1,0 +1,3 @@
+- [ ] Create live Cloud database for 18 tables, capacity rules, safe booking/cancellation actions, and realtime reads.
+- [ ] Build Thai responsive booking board with zones, availability counts, and reserve/return dialogs.
+- [ ] Verify database actions, realtime setup, mobile layout, route metadata, and current build.
